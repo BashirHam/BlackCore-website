@@ -1,0 +1,54 @@
+body{
+    margin: 0px;
+    text-align: center;
+}
+main{
+    margin-left: 20px;
+    margin-right: 80px;
+}
+
+.begin{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    gap: 24px;
+}
+.begin img{
+    width: 50px;
+    height: auto;
+    object-fit: contain;
+}
+.h1{
+    text-align: center;
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: rgba(0, 0, 0, 0.718);
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    overflow: hidden;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    white-space: nowrap;
+}
+.navbar a:hover{
+    background-color: rgba(255, 255, 255, 0.178);
+}
+
+.navbar{
+    border-radius: 8px;
+    max-width: 750px;
+    margin-left: 400px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+.intro{
+    font-family: "rubik";
+}
